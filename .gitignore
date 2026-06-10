@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# Trained models and checkpoints
+models/*
+!models/.gitkeep
+*.h5
+*.keras
+*.ckpt
+*.pb
+checkpoints/
+
+# Large datasets
+
+# Logs and generated outputs
+outputs/logs/*
+outputs/reports/*
+!outputs/logs/.gitkeep
+!outputs/reports/.gitkeep
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
